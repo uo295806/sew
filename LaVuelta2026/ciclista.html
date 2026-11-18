@@ -1,0 +1,157 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Daniel Casavieja Álvarez" />
+    <meta name="description" content="Documento ciclista.html del proyecto LaVuelta2026" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <!-- Enlace al favicon del proyecto -->
+    <link rel="icon" href="multimedia/favicon.ico" />
+</head>
+
+<body>
+    <!-- contenido de ciclista.html  -->
+    <header>
+
+        <!-- Encabezado  -->
+        <h1>
+            <a href="index.html" title="Página principal del sitio web LaVuelta2026">LaVuelta2026</a>
+        </h1>
+
+        <!-- Menú de navegación  -->
+        <nav>
+            <a href="index.html" title="Página principal del sitio web LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información del ciclista" aria-current="page">Ciclista</a>
+            <a href="equipo.html" title="Información del equipo">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Información de la meteorología">Meteorología</a>
+            <a href="clasificaciones.html" title="Clasificaciones de LaVuelta2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos de preguntas sobre LaVuelta2026">Juegos</a>
+            <a href="ayuda.html" title="Ayuda del sitio web LaVuelta2026">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Migas de navegación -->
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Índice</a></li>
+            <li>>></li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Louis Rouland</h2>
+
+        <!-- datos personales del corredor  -->
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Nombre completo: Louis Rouland</li>
+                <li>Fecha de nacimiento: 21/10/2002</li>
+                <li>País de nacimiento: Francia</li>
+                <li>Equipo actual: Cofidis</li>
+                <li>Dorsal: 147</li>
+            </ul>
+
+            <picture>
+                <!-- para pantallas pequeñas (móviles) -->
+                <source srcset="multimedia/Ciclista-movil.png" media="(max-width: 768px)" width="191" height="340" />
+
+                <!-- para pantallas medianas (tablets) -->
+                <source srcset="multimedia/Ciclista-tablet.png" media="(max-width: 1024px)" width="300" height="225" />
+
+                <img src="multimedia/Ciclista-escritorio.png" alt="Fotografía de Louis Rouland" width="300"
+                    height="455" />
+            </picture>
+
+        </section>
+
+        <!-- equipos en los que ha estado el corredor  -->
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>Cofidis</li>
+                <li>Arkéa - B&B Hotels</li>
+                <li>Arkéa - B&B Hôtels Continentale</li>
+                <li>Bourg-en-Bresse Ain Cyclisme</li>
+                <li>VC Pays de Loudéac</li>
+            </ol>
+        </section>
+
+        <!-- datos del corredor temporada 2025  -->
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <tr>
+                    <th scope="col" id="datos">Datos</th>
+                    <th scope="col" id="resultados">Resultados</th>
+                </tr>
+                <tr>
+                    <th scope="row" id="participaciones">Participaciones en carreras</th>
+                    <td headers="resultados participaciones">20</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="victoriasGeneral">Victorias de general</th>
+                    <td headers="resultados victoriasGeneral">0</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="victoriasEtapa">Victorias de etapa</th>
+                    <td headers="resultados victoriasEtapa">0</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="podios">Podiums</th>
+                    <td headers="resultados podios">3</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="sprints">Sprints intermedios</th>
+                    <td headers="resultados sprints">0</td>
+                </tr>
+
+                <tr>
+                    <th scope="row" id="maillots">Maillots</th>
+                    <td headers="resultados maillots">0</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- contenido multimedia -->
+        <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/COF/cofidis">COFIDIS</a> en la Vuelta Ciclista a España
+                2026</p>
+
+            <video controls poster="multimedia/poster.jpg">
+                <source src="multimedia/Video-equipo.mp4" type="video/mp4" />
+                <source src="multimedia/Video-equipo.webm" type="video/webm" />
+            </video>
+
+            <audio controls>
+                <source src="multimedia/Audio_equipo.mp3" type="audio/mpeg" />
+                <source src="multimedia/Audio_equipo.wav" type="audio/wav" />
+            </audio>
+
+        </section>
+    </main>
+
+    <!-- Pie de página común para todos los HTML -->
+    <footer>
+        <p>Daniel Casavieja Álvarez</p>
+        <address>
+            <a href="mailto:UO295806@uniovi.es">UO295806@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+
+</html>

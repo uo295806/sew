@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.uniovi.es etapa.xsd"
+>
+    <nombreEtapa>Mónaco</nombreEtapa>
+
+    <numEtapa>1</numEtapa>
+
+    <longitud unidad ="km">9.4</longitud>
+
+    <fecha>2026-08-22</fecha>
+
+    <mejorTiempo>00:10:57</mejorTiempo>
+
+    <velMedia unidad ="km/h">50.4</velMedia>
+
+    <desnivel unidad ="m">59</desnivel>
+
+    <salida>
+        <lugar>Mónaco</lugar>
+        <coordenadas>
+            <longitudGeo unidad="grados">7.427670</longitudGeo>
+            <latitudGeo unidad="grados">43.739269</latitudGeo>
+            <altitud unidad="metros">42.63</altitud>
+        </coordenadas>
+    </salida>
+
+    <meta>
+        <lugar>Mónaco</lugar>
+        <coordenadas>
+            <longitudGeo unidad="grados">7.421284</longitudGeo>
+            <latitudGeo unidad="grados">43.735022</latitudGeo>
+            <altitud unidad="metros">4.79</altitud>
+        </coordenadas>
+    </meta>
+
+    <tipoEtapa>Contrarreloj individual</tipoEtapa>
+    
+    <referencias>
+        <referencia>https://www.lavuelta.es/es/etapa-1</referencia>
+        <referencia>https://lavueltamonaco.gouv.mc/es/la-vuelta-26-en-monaco</referencia>
+        <referencia>https://www.olympics.com/es/noticias/vuelta-espana-2026-primera-etapa-22-agosto-recorrido-contrarreloj-perfil-como-ver</referencia>
+    </referencias>
+
+    <galeriaFotografias>
+        <fotografia>../multimedia/RecorridoEtapa.jpg</fotografia>
+        <fotografia>../multimedia/Pogacar.jpg</fotografia>
+        <fotografia>../multimedia/Monaco.jpg</fotografia>
+    </galeriaFotografias>
+
+    <galeriaVideos>
+        <video>../multimedia/UltimoKilometro.mp4</video>
+    </galeriaVideos>
+
+    <galeriaSonidos>
+        <podcast>../multimedia/Resumen.mp3</podcast>
+    </galeriaSonidos>
+    
+    <hitos></hitos>
+
+    <recorrido>
+        <punto>
+            <nombrePunto>Salida</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.427670</longitudGeo>
+                <latitudGeo unidad="grados">43.739269</latitudGeo>
+                <altitud unidad="metros">42.63</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">0.000</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.425673</longitudGeo>
+                <latitudGeo unidad="grados">43.740566</latitudGeo>
+                <altitud unidad="metros">55.24</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">0.231</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.427787</longitudGeo>
+                <latitudGeo unidad="grados">43.742284</latitudGeo>
+                <altitud unidad="metros">54.13</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">0.494</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.429564</longitudGeo>
+                <latitudGeo unidad="grados">43.745570</latitudGeo>
+                <altitud unidad="metros">54.22</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">0.888</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.431321</longitudGeo>
+                <latitudGeo unidad="grados">43.746889</latitudGeo>
+                <altitud unidad="metros">49.47</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">1.090</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.432309</longitudGeo>
+                <latitudGeo unidad="grados">43.747870</latitudGeo>
+                <altitud unidad="metros">48.7</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">1.250</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.432204</longitudGeo>
+                <latitudGeo unidad="grados">43.747980</latitudGeo>
+                <altitud unidad="metros">49.75</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">1.260</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.431756</longitudGeo>
+                <latitudGeo unidad="grados">43.747611</latitudGeo>
+                <altitud unidad="metros">48.63</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">1.330</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.431617</longitudGeo>
+                <latitudGeo unidad="grados">43.747115</latitudGeo>
+                <altitud unidad="metros">49.42</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">1.380</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.429594</longitudGeo>
+                <latitudGeo unidad="grados">43.745599</latitudGeo>
+                <altitud unidad="metros">54.45</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">1.620</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.426940</longitudGeo>
+                <latitudGeo unidad="grados">43.741568</latitudGeo>
+                <altitud unidad="metros">54.54</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">2.130</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.426875</longitudGeo>
+                <latitudGeo unidad="grados">43.740783</latitudGeo>
+                <altitud unidad="metros">47.23</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">2.230</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.427770</longitudGeo>
+                <latitudGeo unidad="grados">43.740183</latitudGeo>
+                <altitud unidad="metros">39.54</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">2.330</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.428865</longitudGeo>
+                <latitudGeo unidad="grados">43.741104</latitudGeo>
+                <altitud unidad="metros">28.5</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">2.470</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.429648</longitudGeo>
+                <latitudGeo unidad="grados">43.740223</latitudGeo>
+                <altitud unidad="metros">20.07</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">2.600</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.429425</longitudGeo>
+                <latitudGeo unidad="grados">43.740915</latitudGeo>
+                <altitud unidad="metros">13.1</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">2.690</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.430451</longitudGeo>
+                <latitudGeo unidad="grados">43.742492</latitudGeo>
+                <altitud unidad="metros">8.16</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">2.910</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.431829</longitudGeo>
+                <latitudGeo unidad="grados">43.745317</latitudGeo>
+                <altitud unidad="metros">5.84</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">3.240</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.434755</longitudGeo>
+                <latitudGeo unidad="grados">43.747710</latitudGeo>
+                <altitud unidad="metros">8.95</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">3.610</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.431994</longitudGeo>
+                <latitudGeo unidad="grados">43.745419</latitudGeo>
+                <altitud unidad="metros">4.88</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">3.960</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.430350</longitudGeo>
+                <latitudGeo unidad="grados">43.740740</latitudGeo>
+                <altitud unidad="metros">7.97</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">4.510</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.427782</longitudGeo>
+                <latitudGeo unidad="grados">43.737693</latitudGeo>
+                <altitud unidad="metros">8.36</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">4.870</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.422162</longitudGeo>
+                <latitudGeo unidad="grados">43.736731</latitudGeo>
+                <altitud unidad="metros">3.77</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">5.410</distancia>
+        </punto>
+
+        <punto>
+            <nombrePunto>Punto intermedio</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.422092</longitudGeo>
+                <latitudGeo unidad="grados">43.735138</latitudGeo>
+                <altitud unidad="metros">3.1</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">5.600</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.423456</longitudGeo>
+                <latitudGeo unidad="grados">43.732682</latitudGeo>
+                <altitud unidad="metros">2.9</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">5.910</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.424560</longitudGeo>
+                <latitudGeo unidad="grados">43.732883</latitudGeo>
+                <altitud unidad="metros">3.4</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">6.010</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.424603</longitudGeo>
+                <latitudGeo unidad="grados">43.732279</latitudGeo>
+                <altitud unidad="metros">7</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">6.080</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.420744</longitudGeo>
+                <latitudGeo unidad="grados">43.732151</latitudGeo>
+                <altitud unidad="metros">7</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">6.390</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.417095</longitudGeo>
+                <latitudGeo unidad="grados">43.730039</latitudGeo>
+                <altitud unidad="metros">4.22</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">6.760</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.417263</longitudGeo>
+                <latitudGeo unidad="grados">43.729861</latitudGeo>
+                <altitud unidad="metros">5.35</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">6.790</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.418453</longitudGeo>
+                <latitudGeo unidad="grados">43.729925</latitudGeo>
+                <altitud unidad="metros">1.45</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">6.890</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.418582</longitudGeo>
+                <latitudGeo unidad="grados">43.729016</latitudGeo>
+                <altitud unidad="metros">2.68</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">6.990</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.419285</longitudGeo>
+                <latitudGeo unidad="grados">43.728579</latitudGeo>
+                <altitud unidad="metros">2.76</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">7.090</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.421229</longitudGeo>
+                <latitudGeo unidad="grados">43.728607</latitudGeo>
+                <altitud unidad="metros">2.15</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">7.250</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.422228</longitudGeo>
+                <latitudGeo unidad="grados">43.727416</latitudGeo>
+                <altitud unidad="metros">2.93</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">7.410</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.420149</longitudGeo>
+                <latitudGeo unidad="grados">43.726862</latitudGeo>
+                <altitud unidad="metros">8.21</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">7.610</distancia>
+        </punto>
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.418081</longitudGeo>
+                <latitudGeo unidad="grados">43.725821</latitudGeo>
+                <altitud unidad="metros">6.89</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">7.890</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.414825</longitudGeo>
+                <latitudGeo unidad="grados">43.726708</latitudGeo>
+                <altitud unidad="metros">4.59</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">8.160</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.415334</longitudGeo>
+                <latitudGeo unidad="grados">43.728814</latitudGeo>
+                <altitud unidad="metros">5.22</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">8.510</distancia>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.417938</longitudGeo>
+                <latitudGeo unidad="grados">43.730714</latitudGeo>
+                <altitud unidad="metros">5.77</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">8.780</distancia>
+        </punto>
+        
+        <punto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.422286</longitudGeo>
+                <latitudGeo unidad="grados">43.732397</latitudGeo>
+                <altitud unidad="metros">5.84</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">9.180</distancia>
+        </punto>
+        <punto>
+            <nombrePunto>Meta</nombrePunto>
+            <coordenadas>
+                <longitudGeo unidad="grados">7.421284</longitudGeo>
+                <latitudGeo unidad="grados">43.735022</latitudGeo>
+                <altitud unidad="metros">4.79</altitud>
+            </coordenadas>
+            <distancia unidad="kilómetros">9.490</distancia>
+        </punto>
+    </recorrido>
+
+    <clasificacionEtapa>
+        <corredor posicion="1">
+            <nombreCorredor>Tadej Pogačar</nombreCorredor>
+            <tiempo tipo="absoluto" unidad = "minutos">PT10M57.14S</tiempo>
+        </corredor>
+
+        <corredor posicion="2">
+            <nombreCorredor>Ethan Hayter</nombreCorredor>
+            <tiempo tipo="diferencia" unidad = "segundos">PT0.9S</tiempo>
+        </corredor>
+
+        <corredor posicion="3">
+            <nombreCorredor>Joshua Tarling</nombreCorredor>
+            <tiempo tipo="diferencia" unidad = "segundos">PT4S</tiempo>
+        </corredor>
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+        <corredor posicion="1">
+            <nombreCorredor>Tadej Pogačar</nombreCorredor>
+            <tiempo tipo="absoluto" unidad= "minutos">PT10M57.14S</tiempo>
+        </corredor>
+
+        <corredor posicion="2">
+            <nombreCorredor>Ethan Hayter</nombreCorredor>
+            <tiempo tipo="diferencia" unidad="segundos">PT0.9S</tiempo>
+        </corredor>
+
+        <corredor posicion="3">
+            <nombreCorredor>Joshua Tarling</nombreCorredor>
+            <tiempo tipo="diferencia" unidad="segundos">PT4S</tiempo>
+        </corredor>
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+        <equipo posicion="1">
+            <nombreEquipo>UAE Team Emirates - XRG</nombreEquipo>
+            <tiempo tipo="absoluto" unidad="minutos">PT33M19S</tiempo>
+        </equipo>
+
+        <equipo posicion="2">
+            <nombreEquipo>Team Visma | Lease a Bike</nombreEquipo>
+            <tiempo tipo="diferencia" unidad="segundos">PT3S</tiempo>
+        </equipo>
+
+        <equipo posicion="3">
+            <nombreEquipo>Decathlon CMA CGM Team</nombreEquipo>
+            <tiempo tipo="diferencia" unidad="segundos">PT7S</tiempo>
+        </equipo>
+    </clasificacionEquipos>
+</etapa>

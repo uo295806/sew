@@ -1,0 +1,477 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Mónaco</name>
+    <Style id="salidaMeta">
+      <IconStyle>
+        <color>ff0000ff</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="puerto">
+      <IconStyle>
+        <color>ff00ff00</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="sprint">
+      <IconStyle>
+        <color>ffff0000</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="anonimo">
+      <IconStyle>
+        <color>ff00ffff</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="ruta">
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>Recorrido de la etapa</name>
+      <styleUrl>#ruta</styleUrl>
+      <LineString>
+        <extrude>0</extrude>
+        <tessellate>1</tessellate>
+        <coordinates>7.427670,43.739269,42.63
+7.425673,43.740566,55.24
+7.427787,43.742284,54.13
+7.429564,43.745570,54.22
+7.431321,43.746889,49.47
+7.432309,43.747870,48.7
+7.432204,43.747980,49.75
+7.431756,43.747611,48.63
+7.431617,43.747115,49.42
+7.429594,43.745599,54.45
+7.426940,43.741568,54.54
+7.426875,43.740783,47.23
+7.427770,43.740183,39.54
+7.428865,43.741104,28.5
+7.429648,43.740223,20.07
+7.429425,43.740915,13.1
+7.430451,43.742492,8.16
+7.431829,43.745317,5.84
+7.434755,43.747710,8.95
+7.431994,43.745419,4.88
+7.430350,43.740740,7.97
+7.427782,43.737693,8.36
+7.422162,43.736731,3.77
+7.422092,43.735138,3.1
+7.423456,43.732682,2.9
+7.424560,43.732883,3.4
+7.424603,43.732279,7
+7.420744,43.732151,7
+7.417095,43.730039,4.22
+7.417263,43.729861,5.35
+7.418453,43.729925,1.45
+7.418582,43.729016,2.68
+7.419285,43.728579,2.76
+7.421229,43.728607,2.15
+7.422228,43.727416,2.93
+7.420149,43.726862,8.21
+7.418081,43.725821,6.89
+7.414825,43.726708,4.59
+7.415334,43.728814,5.22
+7.417938,43.730714,5.77
+7.422286,43.732397,5.84
+7.421284,43.735022,4.79</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>Salida - Mónaco</name>
+      <description>Km 0.000</description>
+      <styleUrl>#salidaMeta</styleUrl>
+      <Point>
+        <coordinates>7.427670,43.739269,42.63</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 2</name>
+      <description>Km 0.231</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.425673,43.740566,55.24</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 3</name>
+      <description>Km 0.494</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.427787,43.742284,54.13</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 4</name>
+      <description>Km 0.888</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.429564,43.745570,54.22</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 5</name>
+      <description>Km 1.090</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.431321,43.746889,49.47</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 6</name>
+      <description>Km 1.250</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.432309,43.747870,48.7</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 7</name>
+      <description>Km 1.260</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.432204,43.747980,49.75</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 8</name>
+      <description>Km 1.330</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.431756,43.747611,48.63</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 9</name>
+      <description>Km 1.380</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.431617,43.747115,49.42</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 10</name>
+      <description>Km 1.620</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.429594,43.745599,54.45</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 11</name>
+      <description>Km 2.130</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.426940,43.741568,54.54</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 12</name>
+      <description>Km 2.230</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.426875,43.740783,47.23</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 13</name>
+      <description>Km 2.330</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.427770,43.740183,39.54</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 14</name>
+      <description>Km 2.470</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.428865,43.741104,28.5</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 15</name>
+      <description>Km 2.600</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.429648,43.740223,20.07</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 16</name>
+      <description>Km 2.690</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.429425,43.740915,13.1</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 17</name>
+      <description>Km 2.910</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.430451,43.742492,8.16</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 18</name>
+      <description>Km 3.240</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.431829,43.745317,5.84</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 19</name>
+      <description>Km 3.610</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.434755,43.747710,8.95</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 20</name>
+      <description>Km 3.960</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.431994,43.745419,4.88</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 21</name>
+      <description>Km 4.510</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.430350,43.740740,7.97</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 22</name>
+      <description>Km 4.870</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.427782,43.737693,8.36</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 23</name>
+      <description>Km 5.410</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.422162,43.736731,3.77</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto intermedio</name>
+      <description>Km 5.600</description>
+      <styleUrl>#sprint</styleUrl>
+      <Point>
+        <coordinates>7.422092,43.735138,3.1</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 25</name>
+      <description>Km 5.910</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.423456,43.732682,2.9</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 26</name>
+      <description>Km 6.010</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.424560,43.732883,3.4</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 27</name>
+      <description>Km 6.080</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.424603,43.732279,7</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 28</name>
+      <description>Km 6.390</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.420744,43.732151,7</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 29</name>
+      <description>Km 6.760</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.417095,43.730039,4.22</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 30</name>
+      <description>Km 6.790</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.417263,43.729861,5.35</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 31</name>
+      <description>Km 6.890</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.418453,43.729925,1.45</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 32</name>
+      <description>Km 6.990</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.418582,43.729016,2.68</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 33</name>
+      <description>Km 7.090</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.419285,43.728579,2.76</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 34</name>
+      <description>Km 7.250</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.421229,43.728607,2.15</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 35</name>
+      <description>Km 7.410</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.422228,43.727416,2.93</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 36</name>
+      <description>Km 7.610</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.420149,43.726862,8.21</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 37</name>
+      <description>Km 7.890</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.418081,43.725821,6.89</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 38</name>
+      <description>Km 8.160</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.414825,43.726708,4.59</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 39</name>
+      <description>Km 8.510</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.415334,43.728814,5.22</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 40</name>
+      <description>Km 8.780</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.417938,43.730714,5.77</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 41</name>
+      <description>Km 9.180</description>
+      <styleUrl>#anonimo</styleUrl>
+      <Point>
+        <coordinates>7.422286,43.732397,5.84</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta - Mónaco</name>
+      <description>Km 9.490</description>
+      <styleUrl>#salidaMeta</styleUrl>
+      <Point>
+        <coordinates>7.421284,43.735022,4.79</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

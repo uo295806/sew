@@ -1,0 +1,145 @@
+/* ***********************************************/
+/*                  LaVuelta2026                 */
+/*                Estilos generales              */
+/* ***********************************************/
+/*                 DATOS ESTUDIANTE              */
+/* -----------------------------------------------/
+/*  Nombre y Apellidos: Daniel Casavieja Álvarez */
+/*  Correo electrónico (uniovi): UO295806        */
+/*  Grupo de laboratorio: L11                    */
+/* ***********************************************/
+
+/* Gama cromática
+Color principal #510D0A
+    Contraste de 8.16:1 (AAA) con color secundario
+    Contraste de 14.87:1 (AAA) con color blanco
+
+Color secundario #F3B61F
+    Contraste de 8.16:1 (AAA) con color principal
+    Contraste de 11.52:1 (AAA) con color negro
+
+Color negro #000000
+Color blanco #FFFFFF
+*/
+
+/* Declaración de las variables de colores */
+/* Especificidad: 010 */
+:root {
+    --color-principal: #510D0A;
+    --color-secundario: #F3B61F;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Selección de fuente, color de fondo y de primer plano para todos los elementos en general */
+/* Especificidad: 001 */
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+
+/* Color de fondo y del texto de los elementos header y footer */
+/* Especificidad: 001, 001 */
+header,
+footer {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+}
+
+/* Color y subrayado de los links del header y footer */
+/* Especificidad: 002, 002 */
+header a,
+footer a {
+    color: var(--color-secundario); /*ADVERTENCIA: Color de fondo heredado de header y footer --color-principal */
+    text-decoration-line: none;
+}
+
+
+/* Color de primer plano para los elementos <hx> */
+/* Especificidad: 001 001 001 001 001 001s */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-principal); /*ADVERTENCIA: Color de fondo heredado de body --color-blanco */
+}
+
+/* Color del enlace de la página actual */
+/* Especificidad: 013 */
+header nav a[aria-current="page"] {
+    font-weight: bold;
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    padding: 0.2em;
+}
+
+/* Tamaño y estilo de la lista de las migas de navegación */
+/* Especificidad: 013 */
+header+nav[aria-label="migas"]>ol {
+    font-size: 0.75em;
+    list-style-type: none;
+}
+
+/* Visualización en horizontal de los elementos de la lista de las migas de navegación */
+/* Especificidad: 014 */
+header+nav[aria-label="migas"]>ol>li {
+    display: inline;
+}
+
+/* Mostrar en negrita el nombre de la página actual en las migas de navegación  */
+/* Especificidad: 024 */
+header+nav[aria-label="migas"]>ol>li:last-child {
+    font-weight: bold;
+}
+
+/* Modificar el elemento del nombre del ciclista en la lista de datos personales */
+/* Especificidad: 014 */
+section:has(picture)>ul>li:first-child {
+    font-size: 1.25em;
+    font-weight: bold;
+}
+
+/* Modificar el elemento de la nacionalidad del ciclista en la lista de datos personales */
+/* Especificidad: 014 */
+section:has(picture)>ul>li:nth-child(3) {
+    font-size: 1.25em;
+}
+
+/* Modificar el elemento que muestra el nombre del equipo en la lista de datos personales */
+/* Especificidad: 014 */
+section:has(picture)>ul>li:nth-child(4) {
+    font-weight: bold;
+}
+
+/* Bordes de la tabla */
+/* Especificidad: 001 */
+table {
+    border-collapse: collapse;
+}
+
+/* Borde y relleno de las celdas */
+/* Especificidad: 001, 001 */
+th,
+td {
+    border: 1px solid var(--color-principal);
+    padding: 0.5em;
+}
+
+/* Colores de las celdas de encabezado */
+/* Especificidad: 002 */
+table th {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+    border-color: var(--color-blanco);
+    /* solo especificar el color, el resto del borde ya viene de th, td */
+}
+
+/* Alineación de los encabezados de fila */
+/* Especificidad: 011 */
+th[scope="row"] {
+    text-align: left;
+}
