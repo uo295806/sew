@@ -66,6 +66,12 @@ section:has(article > h4)>h3 {
     grid-column: 1 / -1;
 }
 
+/* Selector de las fichas de los corredores de equipo.html */
+/* Especificidad: 004 */
+section:has(article > h4)>article {
+    text-align: center;
+}
+
 /*------------------------Apartado de POSICIONAMIENTO GENERAL DEL PROYECTO------------------------*/
 
 /* Selector del elemento contenedor body */
