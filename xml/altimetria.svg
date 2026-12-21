@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" width="1500" height="500" viewBox="0 0 1500 500">
+  <rect x="0" y="0" width="1500" height="500" fill="white" stroke-width="0" stroke="white" />
+  <text x="80" y="30" font-family="Verdana" font-size="18" text-anchor="start" font-weight="bold">Etapa 1 - Mónaco (Contrarreloj individual)</text>
+  <line x1="80" y1="430.0" x2="1460" y2="430.0" stroke="#cccccc" stroke-width="1" />
+  <text x="72" y="434.0" font-family="Verdana" font-size="11" text-anchor="end">0</text>
+  <line x1="80" y1="391.6666666666667" x2="1460" y2="391.6666666666667" stroke="#cccccc" stroke-width="1" />
+  <text x="72" y="395.6666666666667" font-family="Verdana" font-size="11" text-anchor="end">10</text>
+  <line x1="80" y1="353.33333333333337" x2="1460" y2="353.33333333333337" stroke="#cccccc" stroke-width="1" />
+  <text x="72" y="357.33333333333337" font-family="Verdana" font-size="11" text-anchor="end">20</text>
+  <line x1="80" y1="315.0" x2="1460" y2="315.0" stroke="#cccccc" stroke-width="1" />
+  <text x="72" y="319.0" font-family="Verdana" font-size="11" text-anchor="end">30</text>
+  <line x1="80" y1="276.6666666666667" x2="1460" y2="276.6666666666667" stroke="#cccccc" stroke-width="1" />
+  <text x="72" y="280.6666666666667" font-family="Verdana" font-size="11" text-anchor="end">40</text>
+  <line x1="80" y1="238.33333333333331" x2="1460" y2="238.33333333333331" stroke="#cccccc" stroke-width="1" />
+  <text x="72" y="242.33333333333331" font-family="Verdana" font-size="11" text-anchor="end">50</text>
+  <line x1="80" y1="200.0" x2="1460" y2="200.0" stroke="#cccccc" stroke-width="1" />
+  <text x="72" y="204.0" font-family="Verdana" font-size="11" text-anchor="end">60</text>
+  <text x="22" y="315.0" font-family="Verdana" font-size="13" text-anchor="middle" transform="rotate(-90 22 315.0)">Altitud (m)</text>
+  <polyline points="80.00,246.65 113.59,218.25 151.84,202.91 209.13,222.16 238.50,240.37 261.77,233.77 263.22,239.29 273.40,233.00 280.67,231.78 315.57,221.27 389.74,220.93 404.28,248.95 418.82,267.50 439.18,307.41 458.08,341.14 471.17,363.80 503.16,390.36 551.15,407.61 604.95,409.30 655.85,411.29 735.83,399.45 788.18,407.35 866.70,424.29 894.33,399.33 939.41,401.29 953.95,400.71 964.13,403.17 1009.21,403.17 1063.01,413.82 1067.38,409.49 1081.92,410.30 1096.46,409.49 1111.00,408.42 1134.27,421.76 1157.53,418.77 1186.62,414.70 1227.33,403.59 1266.60,391.97 1317.49,361.35 1356.75,397.65 1414.92,375.95 1460.00,399.18 1460.00,430.00 80.00,430.00" stroke="#8e1a10" stroke-width="2" stroke-linejoin="round" fill="#d9301f" />
+  <line x1="80.0" y1="190" x2="80.0" y2="430" stroke="#444444" stroke-width="1" stroke-dasharray="4,3" />
+  <text x="84.0" y="186" font-family="Verdana" font-size="12" text-anchor="start" transform="rotate(-90 84.0 186)">Salida (48 m)</text>
+  <line x1="894.330874604847" y1="190" x2="894.330874604847" y2="430" stroke="#444444" stroke-width="1" stroke-dasharray="4,3" />
+  <text x="898.330874604847" y="186" font-family="Verdana" font-size="12" text-anchor="start" transform="rotate(-90 898.330874604847 186)">Punto intermedio (8 m)</text>
+  <line x1="1460.0" y1="190" x2="1460.0" y2="430" stroke="#444444" stroke-width="1" stroke-dasharray="4,3" />
+  <text x="1464.0" y="186" font-family="Verdana" font-size="12" text-anchor="start" transform="rotate(-90 1464.0 186)">Meta (8 m)</text>
+  <line x1="80" y1="200" x2="80" y2="430" stroke="black" stroke-width="2" />
+  <line x1="80" y1="430" x2="1460" y2="430" stroke="black" stroke-width="2" />
+  <line x1="80.0" y1="430" x2="80.0" y2="435" stroke="black" stroke-width="1" />
+  <text x="80.0" y="450" font-family="Verdana" font-size="11" text-anchor="middle">0</text>
+  <line x1="225.41622760800843" y1="430" x2="225.41622760800843" y2="435" stroke="black" stroke-width="1" />
+  <text x="225.41622760800843" y="450" font-family="Verdana" font-size="11" text-anchor="middle">1</text>
+  <line x1="370.83245521601685" y1="430" x2="370.83245521601685" y2="435" stroke="black" stroke-width="1" />
+  <text x="370.83245521601685" y="450" font-family="Verdana" font-size="11" text-anchor="middle">2</text>
+  <line x1="516.2486828240253" y1="430" x2="516.2486828240253" y2="435" stroke="black" stroke-width="1" />
+  <text x="516.2486828240253" y="450" font-family="Verdana" font-size="11" text-anchor="middle">3</text>
+  <line x1="661.6649104320337" y1="430" x2="661.6649104320337" y2="435" stroke="black" stroke-width="1" />
+  <text x="661.6649104320337" y="450" font-family="Verdana" font-size="11" text-anchor="middle">4</text>
+  <line x1="807.0811380400421" y1="430" x2="807.0811380400421" y2="435" stroke="black" stroke-width="1" />
+  <text x="807.0811380400421" y="450" font-family="Verdana" font-size="11" text-anchor="middle">5</text>
+  <line x1="952.4973656480505" y1="430" x2="952.4973656480505" y2="435" stroke="black" stroke-width="1" />
+  <text x="952.4973656480505" y="450" font-family="Verdana" font-size="11" text-anchor="middle">6</text>
+  <line x1="1097.913593256059" y1="430" x2="1097.913593256059" y2="435" stroke="black" stroke-width="1" />
+  <text x="1097.913593256059" y="450" font-family="Verdana" font-size="11" text-anchor="middle">7</text>
+  <line x1="1243.3298208640674" y1="430" x2="1243.3298208640674" y2="435" stroke="black" stroke-width="1" />
+  <text x="1243.3298208640674" y="450" font-family="Verdana" font-size="11" text-anchor="middle">8</text>
+  <line x1="1388.746048472076" y1="430" x2="1388.746048472076" y2="435" stroke="black" stroke-width="1" />
+  <text x="1388.746048472076" y="450" font-family="Verdana" font-size="11" text-anchor="middle">9</text>
+  <text x="1460" y="450" font-family="Verdana" font-size="11" text-anchor="end" font-weight="bold">9.49</text>
+  <text x="770.0" y="472" font-family="Verdana" font-size="13" text-anchor="middle">Distancia (km)</text>
+  <text x="770.0" y="492" font-family="Verdana" font-size="14" text-anchor="middle" font-weight="bold">Desnivel positivo: 59 m</text>
+</svg>

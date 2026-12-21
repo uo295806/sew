@@ -1,0 +1,269 @@
+/* ***********************************************/
+/*                  LaVuelta2026                 */
+/*                Estilos layout                 */
+/* ***********************************************/
+/*                 DATOS ESTUDIANTE              */
+/* -----------------------------------------------/
+/*  Nombre y Apellidos: Daniel Casavieja Álvarez */
+/*  Correo electrónico (uniovi): UO295806        */
+/*  Grupo de laboratorio: L11                    */
+/* ***********************************************/
+
+/*------------------------Apartado de DATOS PERSONALES del ciclista------------------------*/
+/* Selector del contenedor que agrupa la fotografía y los datos personales del ciclista */
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Selector del título h3 de la sección de los datos personales del ciclista */
+/* Especificidad: 003 */
+section:has(picture)>h3 {
+    flex-basis: 100%;
+}
+
+/* Selector que modifica el orden de la imagen */
+/* Especificidad: 003 */
+section:has(picture)>picture {
+    order: 1;
+}
+
+/* Selector que modifica el orden y el estilo de lista de los datos personales */
+/* Especificidad: 003 */
+section:has(picture)>ul {
+    order: 2;
+    list-style-type: none;
+}
+
+/*------------------------Apartado de MULTIMEDIA------------------------*/
+
+/* Selector del apartado multimedia */
+/* Especificidad: 002 */
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 1em;
+}
+
+/*------------------------Apartado de ALINEACION EQUIPO------------------------*/
+
+/* Selector del conteneder de alineacion de corredores de equipo.html */
+/* Especificidad: 003 */
+section:has(article > h4) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Selector del encabezado h3 de alineacion de corredores de equipo.html */
+/* Especificidad: 004 */
+section:has(article > h4)>h3 {
+    grid-column: 1 / -1;
+}
+
+/* Selector de las fichas de los corredores de equipo.html */
+/* Especificidad: 004 */
+section:has(article > h4)>article {
+    text-align: center;
+}
+
+/*------------------------Apartado de POSICIONAMIENTO GENERAL DEL PROYECTO------------------------*/
+
+/* Selector del elemento contenedor body */
+/* Especificidad: 001 */
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        " cabecera "
+        " herramientas "
+        " migas "
+        " contenido "
+        " pie ";
+    grid-template-rows: auto auto auto 1fr auto;
+    margin: 0;
+}
+
+/* Selector de header */
+/* Especificidad: 001 */
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+}
+
+/* Selector de <nav> de la cabecera */
+/* Especificidad: 002 */
+header nav {
+    display: flex;
+    gap: 0.5em;
+
+    margin: 1em;
+}
+
+/* Selector del buscador e icono de admin */
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    margin: 1em;
+    gap: 1em;
+    padding: 0.5em;
+}
+
+/* Selector del buscador para modificar el borde */
+/* Especificidad: 001 */
+search {
+    border: 1px solid;
+}
+
+/* Selector de <nav> con migas de navegación */
+/* Especificidad: 003 */
+body>nav {
+    grid-area: migas;
+}
+
+/* Selector de main */
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+    padding: 1em;
+}
+
+/* Selector de footer */
+/* Especificidad: 001 */
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1em;
+}
+
+/* Selector del elemento botón del menú de la cabecera */
+/* Especificidad: 002 */
+header>button {
+    display: none;
+}
+
+/* Selector del mapa dinámico de etapa.html */
+/* Especificidad: 003 */
+main>section>div {
+    height: 400px;
+}
+
+/* Adaptabilidad de video */
+/* Especificidad: 001 */
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Adaptabilidad de audio */
+/* Especificidad: 001 */
+audio {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Adaptabilidad de imágenes */
+/* Especificidad: 001 */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*------------------------Apartado de MEDIA QUERY para tabletas------------------------*/
+@media (max-width: 1024px) {
+
+    /* Selector de cuadrícula de corredores */
+    /* Especificidad: 003 */
+    section:has(article > h4) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original 4 columnas (escritorio) */
+    }
+
+    /* Selector de header */
+    /* Especificidad: 001, 002 */
+    header,
+    div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Selector de <nav> de la cabecera */
+    /* Especificidad: 002 */
+    header nav {
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        width: 100%;
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original flexible (escritorio) */
+    }
+
+    /* Selector de <nav> abierto de la cabecera */
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1em;
+    }
+
+    /* Selector de <nav> con migas de navegación */
+    /* Especificidad: 003 */
+    body>nav {
+        display: none;
+    }
+
+    /* Selector del elemento botón del menú de la cabecera */
+    /* Especificidad: 002 */
+    header>button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none (escritorio) */
+        margin-bottom: 2em;
+    }
+
+    /* Selector del mapa dinámico de etapa.html */
+    /* Especificidad: 003 */
+    main>section>div {
+        width: 100%;
+    }
+}
+
+/*------------------------Apartado de MEDIA QUERY para móviles------------------------*/
+@media (max-width: 768px) {
+
+    /* Selector de cuadrícula de corredores */
+    /* Especificidad: 003 */
+    section:has(article > h4) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original 2 columnas (tableta) */
+    }
+
+    /* Selector de <nav> de la cabecera */
+    /* Especificidad: 002 */
+    header nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Selector del carrusel de imagenes */
+    /* Especificidad: 003 */
+    article h2+img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 002 */
+    main pre{ 
+        white-space: pre-wrap; /*conserva los espacios en blanco y los saltos de línea, pero permite ajustar el texto*/
+        overflow-wrap: anywhere; /*evita el scroll horizontal en la líneas largas */
+        max-width: 100%;
+    }
+}
